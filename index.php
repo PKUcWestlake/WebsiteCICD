@@ -4,7 +4,7 @@ require 'includes/header.php'; ?>
 <section class="hero">
     <div class="container hero-grid">
         <div class="hero-copy">
-            <div class="eyebrow"><i></i> TEMPAT IDE BERTEMU PRESTASI TEKNIK INFORMATIKA</div>
+            <div class="eyebrow"><i></i> TEMPAT IDE BERTEMU PRESTASI OSCN</div>
             <h1>Mulai dari ide.<br>Melangkah menuju <em>juara.</em></h1>
             <p>Temukan kompetisi, tantang kemampuanmu, dan tunjukkan karya terbaikmu. Satu langkah kecil hari ini bisa menjadi pencapaian besar esok hari.</p>
             <div class="hero-actions"><a class="button button-mint" href="kompetisi.php">Temukan Kompetisi ↗</a><a class="button button-ghost" href="tentang.php">Kenali WebsiteCICD</a></div>
